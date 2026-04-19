@@ -1,0 +1,10 @@
+package ru.netology;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Calculator calculator = new Calculator();
+        int x = calculator.add(5,6);
+        System.out.println(x);
+    }
+}
